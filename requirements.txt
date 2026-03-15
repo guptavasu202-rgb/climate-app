@@ -1,0 +1,8 @@
+streamlit
+pandas
+numpy
+xarray
+netcdf4
+plotly
+scipy
+cftime
